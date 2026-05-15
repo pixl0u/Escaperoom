@@ -1,0 +1,121 @@
+body{
+    background-image: url(content/H5l1p.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#laser {
+    display: none;
+    background-color: red;
+    margin-right: 50%;
+    color: red;
+    margin-left: 10%;
+    
+}
+
+#laser1 {
+    display: none;
+    background-color: red;
+    margin-left: 15%;
+    color: red;
+     margin-right: 23%;
+}
+
+#laser2 {
+    display: none;
+    background-color: red;
+    margin-right: 30%;
+    color: red;
+    margin-left: 10%;
+}
+#laser3 {
+    display: none;
+    background-color: red;
+    margin-left: 60%;
+    margin-right: 10%;
+    color: red;
+     transform: rotate(90deg);
+}
+#laser4 {
+    display: none;
+    background-color: red;
+    margin-left: 20%;
+    color: red;
+     margin-right: 23%;
+     
+}
+#laser5 {
+    display: none;
+    background-color: red;
+   margin-top: -18%;
+    margin-right: 78%;
+    color: red;
+     transform: rotate(90deg);
+}
+
+#start{
+    display: none;
+    width: 10%;
+    position: absolute;
+    left: 10.5%;
+    top: 37%;
+}
+#keypad {
+    display: none;
+    margin: 35%;
+    margin-top: 0%;
+    width: 30%;
+    margin-bottom: 0%;
+}
+#key {
+    display: none;
+    width: 5%;
+    margin-left: 30%;
+    margin-top: 34%;
+}
+#message {
+    display: none;
+    background-color: black;
+    color: white;
+    position: absolute;
+    left: 33%;
+    top: 15%;
+    padding: 5%;
+    font-size: 20px;
+}
+#arrow1 {
+    transform: rotate(180deg);
+    width: 10%;
+    position: absolute;
+    top: 50%;
+}
+#arrow2 {
+    position: absolute;
+    width: 10%;
+    left: 90%;
+     top: 50%;
+}
+#door1{
+    width: 32%;
+    margin-left: 35%;
+    margin-top: 10%;
+}
+#goal{
+    display: none;
+    position: absolute;
+    left: 53%;
+    width: 17%;
+}
+#codes{
+    display: none;
+    font-size: 21vh;
+    margin: 0%;
+    margin-left: 15%;
+}
+#coden{
+    display: none;
+    margin-left: 49%;
+    margin-right: 47%;
+    background-color: rgb(165, 165, 165);
+    padding: 1%;
+}
